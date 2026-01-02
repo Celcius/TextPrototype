@@ -37,8 +37,8 @@
   <Project Path="Unity.InputSystem.TestFramework.csproj" />
   <Project Path="NewAssembly.csproj" />
   <Project Path="Unity.VisualScripting.Shared.Editor.csproj" />
-  <Project Path="Unity.CollabProxy.Editor.csproj" />
   <Project Path="DialogrBasicWindow.csproj" />
+  <Project Path="Unity.CollabProxy.Editor.csproj" />
   <Project Path="AmoaebaUtils.CommandsEditor.csproj" />
   <Project Path="AmoaebaUtils.Dialogr.csproj" />
   <Project Path="Unity.InputSystem.DocCodeSamples.csproj" />
